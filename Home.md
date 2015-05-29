@@ -5,9 +5,11 @@ Welcome to the node-blog wiki!
  ### 操作系统：OSX 10.10.3 (14D136)
 
  ### Nodejs版本：v0.11.12
-
+ 
+ ### 数据库：Mongodb 3.0.3
 # install
 node 环境
+brew install mongodb 
 
 brew install node
 
