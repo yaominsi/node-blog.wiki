@@ -2,8 +2,9 @@ Welcome to the node-blog wiki!
 
 # 开发环境
 
- ## 操作系统：OSX 10.10.3 (14D136)
- ## Nodejs版本：v0.11.12
+ ### 操作系统：OSX 10.10.3 (14D136)
+
+ ### Nodejs版本：v0.11.12
 
 # install
 node 环境
